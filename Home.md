@@ -10,7 +10,12 @@
 ![kals支援情境](https://raw.githubusercontent.com/pulipulichen/kals/kals_stamp/document/wiki_image/k02.jpg)
 
 * **KALS閱讀輔助學習**
-
+  * 增強閱讀文本功能
+    * 增強靜態HTML閱讀文本：以JavaScript方式嵌入KALS標註功能於HTML閱讀文本中
+    * 標註範圍：可依選擇文字位置來進行標註
+    * 閱讀策略輔助
+    * 剖析章節與標註導覽
+ * 可應用於不同載具
 
 - 安裝教學：http://pulipuli.blogspot.tw/2014/08/kals-kals-installation-guide.html
 - 操作教學：[http://pulipuli.blogspot.tw/2010/11/20101127kals.html](http://pulipuli.blogspot.tw/2010/11/20101127kals.html)
