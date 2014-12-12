@@ -7,7 +7,7 @@
 
 * **KALS支援情境**
 
-![k02.jpg](http://lh5.ggpht.com/_yr4MQB4zDus/TPEhBQQekEI/AAAAAAAAHPY/9J0bBepTBow/s1600-h/kals_interface%5B2%5D.png)
+![kals支援情境](https://raw.githubusercontent.com/pulipulichen/kals/kals_stamp/document/wiki_image/k02.jpg)
 
 * **KALS閱讀輔助學習**
 
