@@ -24,14 +24,16 @@ https://netbeans.org/downloads/
 http://www.oracle.com/technetwork/java/javase/downloads/jdk-7-netbeans-download-432126.html
 
 3-2. 透過GitHub去clone KALS project，放到 [xampp]/kals 當中
-操作說明 https://netbeans.org/kb/docs/ide/git.html#clone
+(整個過程請詳看布丁學長該篇http://pulipuli.blogspot.tw/2014/08/gitnetbeansnetbeansgit-clone-git.html)
+另外操作說明參考netbean官網關於處理clone https://netbeans.org/kb/docs/ide/git.html#clone
 
 [STEP 1]
 輸入網址: https://github.com/pulipulichen/kals.git
 User name & User Password: 使用你在GitHub的帳號
 
 [STEP 3]
-指定存放到本地端資料夾 [xampp]/kals 
+指定存放到本地端資料夾 [xampp]/kals (???問題 http://i.imgur.com/E7a3UoL.png?1
+
 
 4. 安裝PostgreSQL
 http://www.postgresql.org/download/
