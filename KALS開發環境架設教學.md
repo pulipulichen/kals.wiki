@@ -43,7 +43,7 @@ User name & User Password: 使用你在GitHub的帳號
 4-3. 把kals-database.sql匯入到kals資料庫中，以建立table跟view https://raw.githubusercontent.com/pulipulichen/kals/master/kals-database.sql
 
 4-4. 拖曳檔案並看到該紅色圈點處按下去執行(execute query, write result to file)
-![]()
+![](https://cloud.githubusercontent.com/assets/10827741/6039422/dd8f96fe-aca1-11e4-9623-6a83672e66c6.png)
 
 5. 進入phpPgAdmin
 http://localhost/kals/phppgadmin/
