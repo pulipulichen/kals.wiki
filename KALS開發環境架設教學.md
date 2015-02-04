@@ -27,6 +27,8 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk-7-netbeans-download-
 (整個過程請詳看布丁學長該篇http://pulipuli.blogspot.tw/2014/08/gitnetbeansnetbeansgit-clone-git.html)
 另外操作說明參考netbean官網關於處理clone https://netbeans.org/kb/docs/ide/git.html#clone
 
+3-3.再安裝TortoiseGit 下載網址：https://code.google.com/p/tortoisegit/wiki/Download
+
 [STEP 1]
 輸入網址: https://github.com/pulipulichen/kals.git
 User name & User Password: 使用你在GitHub的帳號
@@ -34,21 +36,13 @@ User name & User Password: 使用你在GitHub的帳號
 [STEP 3]
 指定存放到本地端資料夾 [xampp]/kals 
 
-處理後如下但仍是無法running 
-![](https://cloud.githubusercontent.com/assets/10827741/6033996/3480e80e-ac58-11e4-9b3f-ec2e4171d65d.png)
-![](https://cloud.githubusercontent.com/assets/10827741/6033995/347e3bcc-ac58-11e4-861f-f8182d0ddfd4.png)
-![](https://cloud.githubusercontent.com/assets/10827741/6033997/348191fa-ac58-11e4-9e41-ae96e164f1c0.png)
-![](https://cloud.githubusercontent.com/assets/10827741/6033998/348468d0-ac58-11e4-9ad5-74ef65bfdec1.png)
-![](https://cloud.githubusercontent.com/assets/10827741/6033999/34862fbc-ac58-11e4-8ac2-a1aa91484400.png)
-![](https://cloud.githubusercontent.com/assets/10827741/6034000/348fc658-ac58-11e4-9c93-72ff6c84d757.png)
-
 
 4. 安裝PostgreSQL
 http://www.postgresql.org/download/
 
 5. 建立資料庫
 
-5-1. 進入phpPgAdmin
+-5-1. 進入phpPgAdmin
 http://localhost/kals/phppgadmin/
 點選左邊的 PostgreSQL
 登入 kals / password
