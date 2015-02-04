@@ -41,7 +41,7 @@ http://www.postgresql.org/download/
 
 5. 建立資料庫
 
--5-1. 進入phpPgAdmin
+5-1. 進入phpPgAdmin
 http://localhost/kals/phppgadmin/
 點選左邊的 PostgreSQL
 登入 kals / password
