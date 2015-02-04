@@ -39,13 +39,13 @@ User name & User Password: 使用你在GitHub的帳號
 4. 安裝PostgreSQL(下載網址 http://www.postgresql.org/download/下載網址)並打開pgAdmin III完成以下動作 
 
 4-1. 在login roles創立kals帳號 密碼:password
-附圖
+![](https://cloud.githubusercontent.com/assets/10827741/6037389/28416696-ac8e-11e4-876e-1c75d59d096e.png)
 4-2. 在database那邊創立kals資料庫名稱 並準備拖曳檔案
-附圖
+
 4-3. 把kals-database.sql匯入到kals資料庫中，以建立table跟view https://raw.githubusercontent.com/pulipulichen/kals/master/kals-database.sql
 
 4-4. 拖曳檔案並看到該紅色圈點處按下去執行(execute query, write result to file)
-附圖
+![]()
 
 5. 進入phpPgAdmin
 http://localhost/kals/phppgadmin/
