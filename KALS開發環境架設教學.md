@@ -1,10 +1,8 @@
 (上傳圖片可以用New Issue，拖曳到編輯框即可上傳 https://github.com/pulipulichen/kals/issues/new)
-
 這是KALS的基本架構
 ![](https://cloud.githubusercontent.com/assets/10827741/6017963/fb6547f2-abcd-11e4-8590-5d82e14947ab.png)
 
 1. 先建立GitHub帳號，並請求布丁(pudding@nccu.edu.tw)幫你把帳號加入KALS專案的合作群組中。
-
 建立帳號網址：https://github.com/join
 
 2. 先下載xampp，下載路徑 快速安裝包：xampp-portable-1.8.1.zip 
