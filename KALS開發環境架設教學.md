@@ -10,9 +10,9 @@
 2. 先下載xampp，下載路徑 快速安裝包：xampp-portable-1.8.1.zip 
 http://cloud-disk-2013.dlll.nccu.edu.tw/public.php?service=files&t=29b4986d541c968062bbb9cc6e20db0e
 
-//3.解壓縮xampp，後到github下載kals-master(壓縮包)https://github.com/pulipulichen/kals/archive/master.zip 放到htdocs資料夾，修改資料夾名稱為kals
+//3. 解壓縮xampp，後到github下載kals-master(壓縮包)https://github.com/pulipulichen/kals/archive/master.zip 放到htdocs資料夾，修改資料夾名稱為kals
 
-3-1.解壓縮xampp到 c:\xampp ，此路徑以下簡稱為 [xampp] 
+3-1. 解壓縮xampp到 c:\xampp ，此路徑以下簡稱為 [xampp] 
 
 3-2. 安裝IDE: NetBeans
 
@@ -31,20 +31,20 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk-7-netbeans-download-
 輸入網址: https://github.com/pulipulichen/kals.git
 User name & User Password: 使用你在GitHub的帳號
 
-[STEP 3]
+[STEP 2]
 指定存放到本地端資料夾 [xampp]/kals 
 
-3-3.再安裝TortoiseGit 下載網址：https://code.google.com/p/tortoisegit/wiki/Download
+3-3. 再安裝TortoiseGit 下載網址：https://code.google.com/p/tortoisegit/wiki/Download
 
-4.安裝PostgreSQL(下載網址 http://www.postgresql.org/download/下載網址)並打開pgAdmin III完成以下動作 
+4. 安裝PostgreSQL(下載網址 http://www.postgresql.org/download/下載網址)並打開pgAdmin III完成以下動作 
 
-4-1在login roles創立kals帳號 密碼:password
+4-1. 在login roles創立kals帳號 密碼:password
 附圖
-4-2 在database那邊創立kals資料庫名稱 並準備拖曳檔案
+4-2. 在database那邊創立kals資料庫名稱 並準備拖曳檔案
 附圖
-4-2.1 把kals-database.sql匯入到kals資料庫中，以建立table跟view https://raw.githubusercontent.com/pulipulichen/kals/master/kals-database.sql
+4-3. 把kals-database.sql匯入到kals資料庫中，以建立table跟view https://raw.githubusercontent.com/pulipulichen/kals/master/kals-database.sql
 
-4-3 拖曳檔案並看到該紅色圈點處按下去執行(execute query, write result to file)
+4-4. 拖曳檔案並看到該紅色圈點處按下去執行(execute query, write result to file)
 附圖
 
 5. 進入phpPgAdmin
