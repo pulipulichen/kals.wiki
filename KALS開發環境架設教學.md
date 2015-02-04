@@ -27,8 +27,6 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk-7-netbeans-download-
 (整個過程請詳看布丁學長該篇http://pulipuli.blogspot.tw/2014/08/gitnetbeansnetbeansgit-clone-git.html)
 另外操作說明參考netbean官網關於處理clone https://netbeans.org/kb/docs/ide/git.html#clone
 
-3-3.再安裝TortoiseGit 下載網址：https://code.google.com/p/tortoisegit/wiki/Download
-
 [STEP 1]
 輸入網址: https://github.com/pulipulichen/kals.git
 User name & User Password: 使用你在GitHub的帳號
@@ -36,6 +34,7 @@ User name & User Password: 使用你在GitHub的帳號
 [STEP 3]
 指定存放到本地端資料夾 [xampp]/kals 
 
+3-3.再安裝TortoiseGit 下載網址：https://code.google.com/p/tortoisegit/wiki/Download
 
 4. 安裝PostgreSQL
 http://www.postgresql.org/download/
