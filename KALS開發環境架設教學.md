@@ -14,7 +14,7 @@ http://cloud-disk-2013.dlll.nccu.edu.tw/public.php?service=files&t=29b4986d541c9
 
 3-2. 安裝IDE: NetBeans
 
-3-1.1 下載NetBeans & 安裝
+3-2.1 下載NetBeans & 安裝
 – NetBeans IDE 7.4 (Please download All version):
 https://netbeans.org/downloads/
 
