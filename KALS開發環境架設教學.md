@@ -36,23 +36,20 @@ User name & User Password: 使用你在GitHub的帳號
 
 3-3.再安裝TortoiseGit 下載網址：https://code.google.com/p/tortoisegit/wiki/Download
 
-4. 安裝PostgreSQL
-http://www.postgresql.org/download/
+4.安裝PostgreSQL(下載網址 http://www.postgresql.org/download/下載網址)並打開pgAdmin III完成以下動作 
 
-5. 建立資料庫
+4-1在login roles創立kals帳號 密碼:password
+附圖
+4-2 在database那邊創立kals資料庫名稱 並準備拖曳檔案
+附圖
+4-2.1 把kals-database.sql匯入到kals資料庫中，以建立table跟view https://raw.githubusercontent.com/pulipulichen/kals/master/kals-database.sql
 
-5-1. 進入phpPgAdmin
+4-3 拖曳檔案並看到該紅色圈點處按下去執行(execute query, write result to file)
+附圖
+
+5. 進入phpPgAdmin
 http://localhost/kals/phppgadmin/
-點選左邊的 PostgreSQL
-登入 kals / password
-
-5-2. 建立資料庫 kals
-
-5-3. 用kals-database.sql匯入到kals資料庫中，以建立table跟view
-https://raw.githubusercontent.com/pulipulichen/kals/master/kals-database.sql
-
-作法參考 http://phpmark.blogspot.tw/2010/03/phppgadmin.html
-「要匯入資料表可以從 phpPgAdmin 中，點選該資料庫 / SQL 項目來操作新增」
+點選左邊的 PostgreSQL以kali帳號登入 密碼password
 
 6. 確認以下網址是正常的JavaScript程式碼
 http://localhost/kals/web_apps/generic/loader/release
