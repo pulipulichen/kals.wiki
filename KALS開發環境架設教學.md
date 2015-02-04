@@ -10,20 +10,20 @@
 2. 先下載xampp，下載路徑 快速安裝包：xampp-portable-1.8.1.zip 
 http://cloud-disk-2013.dlll.nccu.edu.tw/public.php?service=files&t=29b4986d541c968062bbb9cc6e20db0e
 
-3. 解壓縮xampp到 c:\xampp ，此路徑以下簡稱為 [xampp] 
-
 //3.解壓縮xampp，後到github下載kals-master(壓縮包)https://github.com/pulipulichen/kals/archive/master.zip 放到htdocs資料夾，修改資料夾名稱為kals
 
-3. 安裝IDE: NetBeans
+3-1.解壓縮xampp到 c:\xampp ，此路徑以下簡稱為 [xampp] 
 
-3-1. 下載NetBeans & 安裝
+3-2. 安裝IDE: NetBeans
+
+3-1.1 下載NetBeans & 安裝
 – NetBeans IDE 7.4 (Please download All version):
 https://netbeans.org/downloads/
 
 – 安裝時需要搭配JDK，如果電腦內沒有安裝的話就需要下載:
 http://www.oracle.com/technetwork/java/javase/downloads/jdk-7-netbeans-download-432126.html
 
-3-2. 透過GitHub去clone KALS project，放到 [xampp]/kals 當中
+3-2.2. 透過GitHub去clone KALS project，放到 [xampp]/kals 當中
 (整個過程請詳看布丁學長該篇http://pulipuli.blogspot.tw/2014/08/gitnetbeansnetbeansgit-clone-git.html)
 另外操作說明參考netbean官網關於處理clone https://netbeans.org/kb/docs/ide/git.html#clone
 
