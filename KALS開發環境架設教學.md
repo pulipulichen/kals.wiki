@@ -60,8 +60,10 @@ http://localhost/kals/help/config_annotation_scope.html
 
 9.然後看這篇詳細教學:布丁布丁吃甚麼 ─ PostgreSQL的備份與復原
 http://pulipuli.blogspot.tw/2012/12/postgresql.html
+
 9-1 利用命令提示字元進入[C:\Program Files\PostgreSQL\[PostgreSQL版本]\bin\]
 cd "C:\Program Files\PostgreSQL\[PostgreSQL版本]\bin\"
+
 9-2 採取動作 復原（備份回存）
 psql -f [備份檔案名稱.backup.sql] [資料庫] [帳號]
 做完後 kals資料庫算是順利完成
