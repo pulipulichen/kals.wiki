@@ -56,4 +56,4 @@ http://localhost/kals/web_apps/generic/loader/release
 http://localhost/kals/help/config_annotation_scope.html
 
 8.postgres匯入資料庫時要注意，匯出方式選擇"資料和結構"
-
+![1](https://cloud.githubusercontent.com/assets/10827741/6551100/f81c33d4-c66d-11e4-8132-67a313a1f40b.png)
