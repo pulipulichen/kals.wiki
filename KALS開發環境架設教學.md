@@ -54,3 +54,6 @@ http://localhost/kals/web_apps/generic/loader/release
 
 7. 那這個網址就是正常的KALS標註系統
 http://localhost/kals/help/config_annotation_scope.html
+
+8.postgres匯入資料庫時要注意，匯出方式選擇"資料和結構"
+
