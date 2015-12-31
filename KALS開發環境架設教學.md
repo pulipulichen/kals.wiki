@@ -67,3 +67,6 @@ cd "C:\Program Files\PostgreSQL\[PostgreSQL版本]\bin\"
 9-2 採取動作 復原（備份回存）
 psql -f [備份檔案名稱.backup.sql] [資料庫] [帳號]
 做完後 kals資料庫算是順利完成
+
+10 開啟kals網頁之後，應該能夠看到kals正常運作
+如果看不到的話，請再編輯此wiki頁面
